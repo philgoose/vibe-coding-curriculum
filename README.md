@@ -3,6 +3,8 @@
 문제 정의부터 배포 준비까지 12단계 자기주도 실습을 제공합니다.
 
 ## 실행
+[바이브코딩 실습 웹앱 실행](https://philgoose.github.io/vibe-coding-curriculum/)
+
 `index.html`을 열면 별도 설치나 서버 없이 사용할 수 있습니다.
 
 - 레슨별 목표, 프롬프트, 결과물, 검수 질문
